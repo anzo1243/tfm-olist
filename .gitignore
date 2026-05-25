@@ -1,0 +1,45 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- Jupyter ---
+.jupyter/
+*.nbconvert.ipynb
+
+# --- Datos pesados ---
+# Los CSV de Olist se descargan de Kaggle, no se suben al repo
+recomendacion_sentimiento/data/*.csv
+!recomendacion_sentimiento/data/clientes_segmentados.csv
+
+# Imágenes del dataset Fashion (muy pesado)
+*.jpg
+*.jpeg
+*.png
+!**/docs/**/*.png
+
+# --- Docker / Spark volumes ---
+spark/volumes/
+*.log
+
+# --- Modelos entrenados ---
+*.pt
+*.pth
+*.h5
+*.pkl
+*.joblib
+
+# --- IDE / SO ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Archivos temporales del TFM ---
+~$*.docx
+~$*.xlsx
+~$*.pptx
